@@ -3,15 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Discover the effortless and modern way to manage your empire. Find out why!" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="Victorum is the modern, effortless way to manage your Empire — armies, diplomacy, festivals, and treasury in one place." />
+    <meta name="theme-color" content="#dd6d25" />
 
-    <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css?family=Uncial+Antiqua&display=swap" rel="stylesheet" />
+    <meta property="og:title" content="Victorum — Empire Managing System" />
+    <meta property="og:description" content="The modern, effortless way to manage your Empire." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/victorum-system.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato&family=Uncial+Antiqua&display=swap" />
     <link rel="stylesheet" href="main.css" />
-    <link rel="icon" type="image/png" href="src/brand-icon.png" />
+    <link rel="icon" type="image/png" href="assets/brand-icon.png" />
 
-    <title>Victorum - Empire Managing System | CaesarApps</title>
+    <title>Victorum — Empire Managing System | CaesarApps</title>
   </head>
 
   <body>
@@ -19,90 +25,84 @@
       <header>
         <div class="header-wrapper">
           <div class="header__brand">
-            <img class="header__brand-icon" src="src/brand-icon.png" alt="" srcset="" />
+            <img class="header__brand-icon" src="assets/brand-icon.png" alt="Victorum logo" />
             <h3 class="header__brand-title">VICTORUM</h3>
           </div>
 
-          <nav class="main-nav">
+          <nav class="main-nav" aria-label="Primary">
             <a class="main-nav__link" href="https://github.com/feralonsomaccari/victorum-landing-page">GitHub</a>
-            <a class="main-nav__link" href="">Twitter</a>
-            <a class="main-nav__link" href="">Contact</a>
-            <a class="main-nav__link main-nav__link--special" href="">Sign Up!</a>
+            <a class="main-nav__link" href="#" aria-disabled="true">Twitter</a>
+            <a class="main-nav__link" href="#" aria-disabled="true">Contact</a>
+            <a class="main-nav__link main-nav__link--special" href="#" aria-disabled="true">Sign Up!</a>
           </nav>
         </div>
       </header>
 
       <main>
-        <section class="section overview">
+        <section class="section overview" aria-labelledby="overview-title">
           <div class="overview__wrapper">
-            <img class="overview__img" src="src/roman-guy.png" alt="" srcset="" />
+            <img class="overview__img" src="assets/roman-guy.png" alt="Roman citizen mascot" />
             <div class="overview__content">
-              <h1 class="overview__title">Control Your Empire Easily</h1>
+              <h1 id="overview-title" class="overview__title">Control Your Empire Easily</h1>
               <p class="overview__desc">Victorum is the complete solution for managing your Empire efficiently.</p>
             </div>
           </div>
         </section>
 
-        <section class="section product">
+        <section class="section product" aria-labelledby="product-title">
           <div class="product__wrapper">
             <div class="product__content">
-              <h3 class="product__title">Your Empire Will be Optimized</h3>
+              <h3 id="product-title" class="product__title">Your Empire Will be Optimized</h3>
               <p class="product__desc">
-                Victorum uses the most modern technologies for maintain the continuity of your dominance over the region. Fear no more your enemies and start with this new way
-                of administrate an Empire by using Calendar for the festival games, an army control panel for war, and much more.
+                Victorum uses the most modern technologies to maintain the continuity of your dominance over the region. Fear your enemies no more and start with this new way
+                of administrating an Empire — a calendar for the festival games, an army control panel for war, and much more.
               </p>
             </div>
-            <img
-              class="product__image"
-              src="src/victorum-system.png"
-              alt="Live Screenshot of Victorum"
-              srcset=""
-              onClick="window.open('src/victorum-system.png','_blank','','');"
-            />
+            <a class="product__image-link" href="assets/victorum-system.png" target="_blank" rel="noopener">
+              <img class="product__image" src="assets/victorum-system.png" alt="Screenshot of the Victorum dashboard" />
+            </a>
           </div>
         </section>
 
-        <section class="section features">
+        <section class="section features" aria-labelledby="features-title">
           <div class="features__content">
-            <h3 class="features__title">Features</h3>
+            <h3 id="features-title" class="features__title">Features</h3>
             <div class="features__wrapper">
               <article class="features__item">
-                <img class="feature__img" src="src/brand-icon.png" alt="" srcset="" />
-                <div class="feature_content">
+                <img class="feature__img" src="assets/brand-icon.png" alt="" />
+                <div class="feature__content">
                   <h4 class="feature__title">Army Control</h4>
-                  <p class="feature_desc">
-                    Control you army can be a very tough task. And meanwhile your empire keep growing it becomes more and more difficult. But with victorum this will not be a
-                    problem. With the power of GPS and Maps you will know in real time where is your army and tell them what to do next, and even guard your Empire's borders from those Gauls.
+                  <p class="feature__desc">
+                    Controlling your army can be a very tough task, and as your empire keeps growing it becomes more and more difficult. With Victorum it's no longer a problem.
+                    Using GPS and Maps you'll know in real time where your army is and what to tell them next — and even guard your Empire's borders from those Gauls.
                   </p>
                 </div>
               </article>
               <article class="features__item">
-                <img class="feature__img" src="src/brand-icon.png" alt="" srcset="" />
-                <div class="feature_content">
+                <img class="feature__img" src="assets/brand-icon.png" alt="" />
+                <div class="feature__content">
                   <h4 class="feature__title">Better Diplomatics</h4>
-                  <p class="feature_desc">
-                    Victorum make diplomatic relationship more ease with the ability of monitoring your Emissaries actions. No more misleading words that had started so many
-                    wars.
+                  <p class="feature__desc">
+                    Victorum makes diplomatic relationships easier by letting you monitor your emissaries' actions. No more misleading words that have started so many wars.
                   </p>
                 </div>
               </article>
               <article class="features__item">
-                <img class="feature__img" src="src/brand-icon.png" alt="" srcset="" />
-                <div class="feature_content">
+                <img class="feature__img" src="assets/brand-icon.png" alt="" />
+                <div class="feature__content">
                   <h4 class="feature__title">Festivals Management</h4>
-                  <p class="feature_desc">
-                    I know right? You win a war and you want to celebrate it within all the Empire but this is a very hard task to accomplish. Well Victorum offers a very simple
-                    way to organize the Games and also a Gladiators tracker service.
+                  <p class="feature__desc">
+                    You win a war and want to celebrate it across the whole Empire — but that's a hard task to pull off. Victorum offers a very simple way to organize the
+                    Games, including a Gladiators tracker service.
                   </p>
                 </div>
               </article>
               <article class="features__item">
-                <img class="feature__img" src="src/brand-icon.png" alt="" srcset="" />
-                <div class="feature_content">
+                <img class="feature__img" src="assets/brand-icon.png" alt="" />
+                <div class="feature__content">
                   <h4 class="feature__title">Economic Monitor</h4>
-                  <p class="feature_desc">
-                    Control and share the loot of war are often a very stressful process. But with Victorum you will have a easy way of keeping track of the total of your
-                    treasure and even tips on how to manage it.
+                  <p class="feature__desc">
+                    Sharing out the loot of war is often a stressful process. With Victorum you get an easy way to keep track of your treasure — and tips on how to manage it.
                   </p>
                 </div>
               </article>
@@ -110,43 +110,43 @@
           </div>
         </section>
 
-        <section class="section comments">
+        <section class="section comments" aria-labelledby="comments-title">
           <div class="comments__content">
-            <h3 class="comments__title">See what our users are saying</h3>
+            <h3 id="comments-title" class="comments__title">See what our users are saying</h3>
             <div class="comments__wrapper">
-              <article class="comments_item">
-                <div class="comment_photo comment_photo--1"></div>
-                <h4 class="comment_user">Marcus Aurelius</h4>
-                <p class="comment_desc">
-                  "Thanks to <span class="brand-text">Victorum</span> I managed to expand the Empire to its former glory with the filosofy on my side. And who know what great
+              <article class="comments__item">
+                <div class="comment__photo comment__photo--1" role="img" aria-label="Marcus Aurelius"></div>
+                <h4 class="comment__user">Marcus Aurelius</h4>
+                <p class="comment__desc">
+                  "Thanks to <span class="brand-text">Victorum</span> I managed to expand the Empire to its former glory with philosophy on my side. And who knows what great
                   things my son will do with the legacy I left to him and this wonderful system."
                 </p>
               </article>
-              <article class="comments_item">
-                <div class="comment_photo comment_photo--2"></div>
-                <h4 class="comment_user">Claudio</h4>
-                <p class="comment_desc">
+              <article class="comments__item">
+                <div class="comment__photo comment__photo--2" role="img" aria-label="Claudio"></div>
+                <h4 class="comment__user">Claudio</h4>
+                <p class="comment__desc">
                   "They made f-f-fun of me but I was the one who told my family to use <span class="brand-text">Victorum</span>. Of course they didn't use it well. But
                   lo-lo-look at me now, we are better than ever."
                 </p>
               </article>
-              <article class="comments_item">
-                <div class="comment_photo comment_photo--3"></div>
-                <h4 class="comment_user">Cleopatra</h4>
-                <p class="comment_desc">"I became a success empress thanks to <span class="brand-text">Victorum</span> I didn't poison anybody."</p>
+              <article class="comments__item">
+                <div class="comment__photo comment__photo--3" role="img" aria-label="Cleopatra"></div>
+                <h4 class="comment__user">Cleopatra</h4>
+                <p class="comment__desc">"I became a successful empress thanks to <span class="brand-text">Victorum</span> — and I didn't poison anybody."</p>
               </article>
-              <article class="comments_item">
-                <div class="comment_photo comment_photo--4"></div>
-                <h4 class="comment_user">Caligula</h4>
-                <p class="comment_desc">"I don't care if they respect me as long <span class="brand-text">Victorum</span> system keep working"</p>
+              <article class="comments__item">
+                <div class="comment__photo comment__photo--4" role="img" aria-label="Caligula"></div>
+                <h4 class="comment__user">Caligula</h4>
+                <p class="comment__desc">"I don't care if they respect me as long as the <span class="brand-text">Victorum</span> system keeps working."</p>
               </article>
             </div>
           </div>
         </section>
 
-        <section class="section join">
+        <section class="section join" aria-labelledby="join-title">
           <div class="join__wrapper">
-            <h3 class="join__title">Are you ready to consolidate your Power?</h3>
+            <h3 id="join-title" class="join__title">Are you ready to consolidate your Power?</h3>
             <a class="btn" href="https://github.com/feralonsomaccari/victorum-landing-page">Sign Up!</a>
           </div>
         </section>
@@ -155,13 +155,13 @@
       <footer>
         <div class="footer__wrapper">
           <span class="footer__author">
-            © 2020 Victorum™ A project made by <small>🦉</small> <a href="https://github.com/feralonsomaccari" target="_blank" rel="noopener">Fer Alonso Maccari</a>.
+            © 2020 Victorum™ — a project made by <small aria-hidden="true">🦉</small> <a href="https://github.com/feralonsomaccari" target="_blank" rel="noopener">Fer Alonso Maccari</a>.
           </span>
-          <nav class="main-nav main-nav--footer">
+          <nav class="main-nav main-nav--footer" aria-label="Footer">
             <a class="main-nav__link" href="https://github.com/feralonsomaccari/victorum-landing-page">GitHub</a>
-            <a class="main-nav__link" href="">Twitter</a>
-            <a class="main-nav__link" href="">Contact</a>
-            <a class="main-nav__link main-nav__link--special" href="">Sign Up!</a>
+            <a class="main-nav__link" href="#" aria-disabled="true">Twitter</a>
+            <a class="main-nav__link" href="#" aria-disabled="true">Contact</a>
+            <a class="main-nav__link main-nav__link--special" href="#" aria-disabled="true">Sign Up!</a>
           </nav>
         </div>
       </footer>
