@@ -214,7 +214,7 @@ footer a {
 
 /* 5.1 Overview */
 .overview {
-  background-image: url("assets/bg-rome.jpg");
+  background-image: url("assets/bg-rome.webp");
   background-position: 0% 60%;
   background-size: cover;
   width: 100%;
@@ -375,25 +375,25 @@ footer a {
 }
 
 .comment__photo--1 {
-  background-image: url("assets/trajan.png");
+  background-image: url("assets/trajan.webp");
   background-size: cover;
   background-position: 50% 50%;
 }
 
 .comment__photo--2 {
-  background-image: url("assets/roman-guy.png");
+  background-image: url("assets/roman-guy.webp");
   background-size: 175%;
   background-position: 30% 7%;
 }
 
 .comment__photo--3 {
-  background-image: url("assets/cleopatra.png");
+  background-image: url("assets/cleopatra.webp");
   background-size: cover;
   background-position: 50% 0;
 }
 
 .comment__photo--4 {
-  background-image: url("assets/augustus.png");
+  background-image: url("assets/augustus.webp");
   background-size: cover;
   background-position: 50% 0;
 }
