@@ -1,6 +1,6 @@
 # Victorum
 
-A parody landing page for a fictional SaaS that helps Roman emperors manage their empires — armies, diplomacy, festivals, and treasury, all in one place.
+A parody landing page for a fictional SaaS that helps Roman emperors manage their empires - armies, diplomacy, festivals, and treasury, all in one place.
 
 Built with vanilla HTML and CSS, no frameworks, no build step.
 
@@ -29,6 +29,3 @@ Then open the URL it prints (usually http://localhost:3000).
 
 Or just open `index.html` directly in a browser — there's no build step.
 
-## License
-
-MIT
