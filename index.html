@@ -59,27 +59,28 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="wrapper">
-      <header>
+      <header role="banner">
         <div class="header-wrapper">
-          <div class="header__brand">
-            <img class="header__brand-icon" src="assets/brand-icon.png" alt="Victorum logo" />
-            <h3 class="header__brand-title">VICTORUM</h3>
-          </div>
+          <a class="header__brand" href="#main-content">
+            <img class="header__brand-icon" src="assets/brand-icon.png" alt="" />
+            <span class="header__brand-title">VICTORUM</span>
+          </a>
 
           <nav class="main-nav" aria-label="Primary">
             <a class="main-nav__link" href="https://github.com/feralonsomaccari/victorum-landing-page">GitHub</a>
-            <a class="main-nav__link" href="#" aria-disabled="true">Twitter</a>
-            <a class="main-nav__link" href="#" aria-disabled="true">Contact</a>
-            <a class="main-nav__link main-nav__link--special" href="#" aria-disabled="true">Sign Up!</a>
+            <button class="main-nav__link" type="button" disabled>Twitter</button>
+            <button class="main-nav__link" type="button" disabled>Contact</button>
+            <button class="main-nav__link main-nav__link--special" type="button" disabled>Sign Up!</button>
           </nav>
         </div>
       </header>
 
-      <main>
+      <main id="main-content" tabindex="-1">
         <section class="section overview" aria-labelledby="overview-title">
           <div class="overview__wrapper">
-            <img class="overview__img" src="assets/roman-guy.png" alt="Roman citizen mascot" />
+            <img class="overview__img" src="assets/roman-guy.png" alt="" />
             <div class="overview__content">
               <h1 id="overview-title" class="overview__title">Control Your Empire Easily</h1>
               <p class="overview__desc">Victorum is the complete solution for managing your Empire efficiently.</p>
@@ -90,13 +91,19 @@
         <section class="section product" aria-labelledby="product-title">
           <div class="product__wrapper">
             <div class="product__content">
-              <h3 id="product-title" class="product__title">Your Empire Will Be Optimized</h3>
+              <h2 id="product-title" class="product__title">Your Empire Will Be Optimized</h2>
               <p class="product__desc">
                 Victorum uses the most modern technologies to maintain the continuity of your dominance across the region. Fear your enemies no more and embrace this new way
                 of administering an Empire — a calendar for the festival games, an army control panel for war, and much more.
               </p>
             </div>
-            <a class="product__image-link" href="assets/victorum-system.png" target="_blank" rel="noopener">
+            <a
+              class="product__image-link"
+              href="assets/victorum-system.png"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open full-size Victorum dashboard screenshot in a new tab"
+            >
               <img class="product__image" src="assets/victorum-system.png" alt="Screenshot of the Victorum dashboard" />
             </a>
           </div>
@@ -104,12 +111,12 @@
 
         <section class="section features" aria-labelledby="features-title">
           <div class="features__content">
-            <h3 id="features-title" class="features__title">Features</h3>
+            <h2 id="features-title" class="features__title">Features</h2>
             <div class="features__wrapper">
               <article class="features__item">
                 <img class="feature__img" src="assets/feature-army.png" alt="" />
                 <div class="feature__content">
-                  <h4 class="feature__title">Army Control</h4>
+                  <h3 class="feature__title">Army Control</h3>
                   <p class="feature__desc">
                     Controlling your army is a tough task, and as your empire keeps growing it becomes more and more difficult. With Victorum it's no longer a problem.
                     Using GPS and Maps you'll know in real time where your army is and what orders to give next — and even guard your Empire's borders from those Gauls.
@@ -119,7 +126,7 @@
               <article class="features__item">
                 <img class="feature__img" src="assets/brand-icon.png" alt="" />
                 <div class="feature__content">
-                  <h4 class="feature__title">Better Diplomacy</h4>
+                  <h3 class="feature__title">Better Diplomacy</h3>
                   <p class="feature__desc">
                     Victorum makes diplomatic relationships easier by letting you monitor your emissaries' actions. No more misleading words that have started so many wars.
                   </p>
@@ -128,7 +135,7 @@
               <article class="features__item">
                 <img class="feature__img" src="assets/brand-icon.png" alt="" />
                 <div class="feature__content">
-                  <h4 class="feature__title">Festival Management</h4>
+                  <h3 class="feature__title">Festival Management</h3>
                   <p class="feature__desc">
                     You win a war and want to celebrate it across the whole Empire — but that's a hard task to pull off. Victorum offers a very simple way to organize the
                     Games, including a Gladiator tracker service.
@@ -138,7 +145,7 @@
               <article class="features__item">
                 <img class="feature__img" src="assets/brand-icon.png" alt="" />
                 <div class="feature__content">
-                  <h4 class="feature__title">Economic Monitor</h4>
+                  <h3 class="feature__title">Economic Monitor</h3>
                   <p class="feature__desc">
                     Dividing the spoils of war is often a stressful process. With Victorum you get an easy way to keep track of your treasure — and tips on how to manage it.
                   </p>
@@ -150,32 +157,32 @@
 
         <section class="section comments" aria-labelledby="comments-title">
           <div class="comments__content">
-            <h3 id="comments-title" class="comments__title">See what our users are saying</h3>
+            <h2 id="comments-title" class="comments__title">See what our users are saying</h2>
             <div class="comments__wrapper">
               <article class="comments__item">
-                <div class="comment__photo comment__photo--1" role="img" aria-label="Marcus Aurelius"></div>
-                <h4 class="comment__user">Marcus Aurelius</h4>
+                <div class="comment__photo comment__photo--1" aria-hidden="true"></div>
+                <h3 class="comment__user">Marcus Aurelius</h3>
                 <p class="comment__desc">
                   "Thanks to <span class="brand-text">Victorum</span> I managed to expand the Empire to its former glory with philosophy on my side. And who knows what great
                   things my son will do with the legacy I left to him and this wonderful system."
                 </p>
               </article>
               <article class="comments__item">
-                <div class="comment__photo comment__photo--2" role="img" aria-label="Claudio"></div>
-                <h4 class="comment__user">Claudio</h4>
+                <div class="comment__photo comment__photo--2" aria-hidden="true"></div>
+                <h3 class="comment__user">Claudio</h3>
                 <p class="comment__desc">
                   "They made f-f-fun of me, but I was the one who told my family to use <span class="brand-text">Victorum</span>. Of course they didn't use it well. But
                   lo-lo-look at me now — we are better than ever."
                 </p>
               </article>
               <article class="comments__item">
-                <div class="comment__photo comment__photo--3" role="img" aria-label="Cleopatra"></div>
-                <h4 class="comment__user">Cleopatra</h4>
+                <div class="comment__photo comment__photo--3" aria-hidden="true"></div>
+                <h3 class="comment__user">Cleopatra</h3>
                 <p class="comment__desc">"I became a successful empress thanks to <span class="brand-text">Victorum</span> — and I didn't poison anybody."</p>
               </article>
               <article class="comments__item">
-                <div class="comment__photo comment__photo--4" role="img" aria-label="Caligula"></div>
-                <h4 class="comment__user">Caligula</h4>
+                <div class="comment__photo comment__photo--4" aria-hidden="true"></div>
+                <h3 class="comment__user">Caligula</h3>
                 <p class="comment__desc">"I don't care if they respect me as long as the <span class="brand-text">Victorum</span> system keeps working."</p>
               </article>
             </div>
@@ -184,22 +191,22 @@
 
         <section class="section join" aria-labelledby="join-title">
           <div class="join__wrapper">
-            <h3 id="join-title" class="join__title">Are you ready to consolidate your power?</h3>
+            <h2 id="join-title" class="join__title">Are you ready to consolidate your power?</h2>
             <a class="btn" href="https://github.com/feralonsomaccari/victorum-landing-page">Sign Up!</a>
           </div>
         </section>
       </main>
 
-      <footer>
+      <footer role="contentinfo">
         <div class="footer__wrapper">
           <span class="footer__author">
-            © 2020 Victorum™ — a project made by <small aria-hidden="true">🦉</small> <a href="https://github.com/feralonsomaccari" target="_blank" rel="noopener">Fer Alonso Maccari</a>.
+            © 2020 Victorum™ — a project made by <span aria-hidden="true">🦉</span> <a href="https://github.com/feralonsomaccari" target="_blank" rel="noopener">Fer Alonso Maccari</a>.
           </span>
           <nav class="main-nav main-nav--footer" aria-label="Footer">
             <a class="main-nav__link" href="https://github.com/feralonsomaccari/victorum-landing-page">GitHub</a>
-            <a class="main-nav__link" href="#" aria-disabled="true">Twitter</a>
-            <a class="main-nav__link" href="#" aria-disabled="true">Contact</a>
-            <a class="main-nav__link main-nav__link--special" href="#" aria-disabled="true">Sign Up!</a>
+            <button class="main-nav__link" type="button" disabled>Twitter</button>
+            <button class="main-nav__link" type="button" disabled>Contact</button>
+            <button class="main-nav__link main-nav__link--special" type="button" disabled>Sign Up!</button>
           </nav>
         </div>
       </footer>
