@@ -6,7 +6,7 @@ Built with vanilla HTML and CSS, no frameworks, no build step.
 
 **Live site:** https://feralonsomaccari.github.io/victorum-landing-page/
 
-![Victorum dashboard mockup](./assets/victorum-system.webp)
+![Victorum landing page screenshot](./assets/readme-image.png)
 
 ## What's inside
 
