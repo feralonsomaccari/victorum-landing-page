@@ -1,25 +1,34 @@
-# Victorum Landing Page
+# Victorum
 
-This is a Landing Page for a parody/fake System designed to humorously manage an Empire. Controlling an Empire is no easy task, but this landing page is crafted with a mobile-first approach, using pure CSS and no frameworks.
+A parody landing page for a fictional SaaS that helps Roman emperors manage their empires — armies, diplomacy, festivals, and treasury, all in one place.
 
-Live site: https://feralonsomaccari.github.io/victorum-landing-page/
+Built with vanilla HTML and CSS, no frameworks, no build step.
 
-![site image](./src/caligula_quote.png)
+**Live site:** https://feralonsomaccari.github.io/victorum-landing-page/
 
-------
-### Why?
-I created this landing page as a practice project to enhance my web development skills. By building it without using any frameworks, I focused on honing the following aspects of web development:
+![Victorum dashboard mockup](./assets/victorum-system.webp)
 
-- CSS
-- HTML
-- Mobile first approach
-- Responsive design
-- SEO
-- BEM Naming convention
+## What's inside
 
-------
-# Local Setup
+- Mobile-first responsive layout (CSS Grid + Flexbox)
+- BEM naming, single stylesheet with a fluid type scale
+- Accessibility: semantic landmarks, skip link, focus styles, `prefers-reduced-motion`
+- SEO + social: Open Graph, Twitter Card, JSON-LD (`SoftwareApplication`), canonical URL
+- WebP images at q=80 (≈60% smaller than the original PNG/JPG assets)
+- Favicons (16/32/180)
+
+## Run locally
 
 ```sh
-Clone it and open index.html
+git clone https://github.com/feralonsomaccari/victorum-landing-page.git
+cd victorum-landing-page
+npx serve
 ```
+
+Then open the URL it prints (usually http://localhost:3000).
+
+Or just open `index.html` directly in a browser — there's no build step.
+
+## License
+
+MIT
