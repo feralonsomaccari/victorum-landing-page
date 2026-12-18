@@ -214,13 +214,52 @@ footer a {
 
 /* 5.1 Overview */
 .overview {
-  background-image: url("assets/bg-rome.webp");
-  background-position: 0% 60%;
-  background-size: cover;
+  position: relative;
+  isolation: isolate;
+  overflow: clip; /* not hidden: that would capture the scroll timeline */
   width: 100%;
   color: var(--text-color-secondary);
   text-align: center;
   padding-block: var(--space-lg);
+}
+
+.overview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/bg-rome.webp") 0% 60% / cover;
+}
+
+/* Scrim: keeps white text at 4.5:1+ on the sky, fades into the header */
+.overview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgb(60 22 0 / 0), rgb(60 22 0 / 0.5) 25%);
+}
+
+/* Parallax: background scrolls slower than content */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .overview {
+      view-timeline: --overview;
+    }
+
+    .overview::before {
+      top: -30%;
+      animation: overview-parallax linear both;
+      animation-timeline: --overview;
+      animation-range: exit-crossing 0% exit-crossing 100%;
+    }
+  }
+}
+
+@keyframes overview-parallax {
+  to {
+    transform: translateY(23%); /* 30% overhang / 130% height */
+  }
 }
 
 .overview__wrapper {
